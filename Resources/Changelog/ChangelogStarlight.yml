@@ -1,60 +1,4 @@
 Entries:
-- author: DrSmugleaf, stinkiestdog, AraiMaia.
-  changes:
-  - message: Chat Stacking.
-    type: Add
-  id: 410574
-  time: '2026-11-18T08:36:28.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7294
-- author: CrazyPhantom
-  changes:
-  - message: Added Chat stacking Settings.
-    type: Add
-  id: 410575
-  time: '2026-11-18T08:36:28.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7294
-- author: CrazyPhantom
-  changes:
-  - message: Fixed some issues with Chat Stacking.
-    type: Fix
-  id: 410576
-  time: '2026-11-18T08:36:28.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7294
-- author: W0lsZcZ4n
-  changes:
-  - message: Added ID/PDA replacement form to the document printer.
-    type: Add
-  id: 410577
-  time: '2026-11-18T08:36:30.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7210
-- author: SirLutz
-  changes:
-  - message: Antagscaling; Gunnery now counts as 1.5 Security officers, HoS as 1.5->2, Detective 0.75->1.
-    type: Tweak
-  id: 410578
-  time: '2026-11-18T09:04:27.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7281
-- author: SirLutz
-  changes:
-  - message: Carps attack now simplehostile, simplehostile like orecrabs attacked carps but they didnt fight back.
-    type: Add
-  id: 410579
-  time: '2026-11-18T09:04:27.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7281
-- author: SirLutz
-  changes:
-  - message: Increased threshhold for randomriftSharks, from one shark needing 8 crew to 12.
-    type: Tweak
-  id: 410580
-  time: '2026-11-18T09:04:27.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7281
-- author: SirLutz
-  changes:
-  - message: Cleanup of my own code, following points.
-    type: Fix
-  id: 410581
-  time: '2026-11-18T09:04:27.000000+00:00'
-  url: https://github.com/ss14Starlight/space-station-14/pull/7281
 - author: SirLutz
   changes:
   - message: Dragonrifts now dont spawn random colours anymore, and hopefully sharks also dont get odd colours.
@@ -2799,4 +2743,60 @@ Entries:
   id: 410973
   time: '2026-11-30T06:09:04.000000+00:00'
   url: https://github.com/ss14Starlight/space-station-14/pull/7616
+- author: cloudzvv
+  changes:
+  - message: 'tider mantle now has the same resistances as the base scarves](tweak: tider mantle now has the same resistances as the base scarves.'
+    type: Tweak
+  id: 410974
+  time: '2026-11-30T06:46:09.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7622
+- author: Mack
+  changes:
+  - message: Fixed Festive Feast and Clown Tear Soup not having possible recipes.
+    type: Fix
+  id: 410975
+  time: '2026-11-30T07:55:47.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7033
+- author: Hot Mic
+  changes:
+  - message: 'Added 3 new generic signs: Clothing, Garage, and Transit Tube. Sprite work by Conf.'
+    type: Add
+  id: 410976
+  time: '2026-11-30T09:25:16.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7627
+- author: Hartlys
+  changes:
+  - message: adjusted Experiment speed bonus ~115% maximum (was 125%) and ~91% minimum (was ~94%), unarmoured clothing slots reduce speed less than previously.
+    type: Tweak
+  id: 410977
+  time: '2026-11-30T09:47:27.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7628
+- author: wonderfulnewworld
+  changes:
+  - message: Vehicles moving at crash speed will now flip flippable structures.
+    type: Add
+  id: 410978
+  time: '2026-11-30T09:47:30.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7626
+- author: wonderfulnewworld
+  changes:
+  - message: Fixed vehicle misprediction around unanchored objects.
+    type: Fix
+  id: 410979
+  time: '2026-11-30T09:47:30.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7626
+- author: wonderfulnewworld
+  changes:
+  - message: People with the Wheelchair User trait will no longer spawn in cryopods.
+    type: Fix
+  id: 410980
+  time: '2026-11-30T09:47:30.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7626
+- author: TheDollHouse
+  changes:
+  - message: Re-added Star Backpack and Star Satchel to Mining Specialist loadouts.
+    type: Fix
+  id: 410981
+  time: '2026-11-30T10:13:35.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/7617
 Order: -1
